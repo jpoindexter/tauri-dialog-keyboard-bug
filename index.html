@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Dialog Keyboard Bug Reproduction</title>
+  <style>
+    body { font-family: system-ui; padding: 40px; }
+    input { font-size: 18px; padding: 10px; width: 300px; margin: 10px 0; }
+    .info { background: #ffe0e0; padding: 20px; border-radius: 8px; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <h1>tauri-plugin-dialog Keyboard Bug</h1>
+
+  <div class="info">
+    <strong>Bug:</strong> On macOS, after the dialog plugin is initialized,
+    keyboard input is inverted. You must hold ⌘ (Command) to type normally.
+  </div>
+
+  <h3>Try typing in this input:</h3>
+  <input type="text" placeholder="Type here - keyboard should be broken" autofocus>
+
+  <p>Expected: Normal typing</p>
+  <p>Actual: Must hold ⌘ to type, or keys don't register</p>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

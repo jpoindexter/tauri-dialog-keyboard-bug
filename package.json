@@ -1,0 +1,18 @@
+{
+  "name": "tauri-dialog-keyboard-bug",
+  "version": "0.0.1",
+  "description": "Minimal reproduction of macOS keyboard bug with tauri-plugin-dialog",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0",
+    "vite": "^6.0.0"
+  }
+}
